@@ -1,12 +1,19 @@
 numpy
 pandas
 scipy
-scikit-learn
-networkx>=3.0
+tqdm
+networkx
+python-louvain
+igraph
+leidenalg
 matplotlib
 seaborn
 plotly
-umap-learn
-xgboost
+scikit-learn
+gensim
+node2vec
+# DeepLearning on Graphs (uncomment if using GCN/GraphSAGE)
+# torch>=2.0.0
+# torch-geometric>=2.4.0
 jupyter
 ipykernel
